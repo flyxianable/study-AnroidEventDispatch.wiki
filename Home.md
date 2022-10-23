@@ -61,7 +61,7 @@
 
     public boolean dispatchTouchEvent(MotionEvent ev) {
         ...
-       if (onFilterTouchEventForSecurity(ev)) {
+       if (**onFilterTouchEventForSecurity**(ev)) {
          final int action = ev.getAction();
             final int actionMasked = action & MotionEvent.ACTION_MASK;
 
@@ -80,7 +80,7 @@
                     || mFirstTouchTarget != null) {
                 final boolean disallowIntercept = (mGroupFlags & FLAG_DISALLOW_INTERCEPT) != 0;
                 if (!disallowIntercept) {
-                    intercepted = onInterceptTouchEvent(ev);
+                    intercepted = **onInterceptTouchEvent**(ev);
                     ev.setAction(action); // restore action in case it was changed
                 } else {
                     intercepted = false;
@@ -127,13 +127,4 @@
 
 }
    
-
-
-
-
-
-
-
-
-
 
