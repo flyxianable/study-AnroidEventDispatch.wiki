@@ -56,13 +56,18 @@
         return false;
     }
 
-**2、ViewGroup dispatchTouchEvent源码**
+**2、ViewGroup dispatchTouchEvent源码 （1）**
 
 
     public boolean dispatchTouchEvent(MotionEvent ev) {
         ...
 
-       _**if (onFilterTouchEventForSecurity(ev)) {**_
+        //（2）
+        //见View的onFilterTouchEventForSecurity方法
+       //Filter the touch event to apply security policies.
+      //Params:  event – The motion event to be filtered.
+      //Returns:  True if the event should be dispatched, false if the event should be dropped.
+       if (onFilterTouchEventForSecurity(ev)) {
 
          final int action = ev.getAction();
             final int actionMasked = action & MotionEvent.ACTION_MASK;
@@ -83,7 +88,9 @@
                 final boolean disallowIntercept = (mGroupFlags & FLAG_DISALLOW_INTERCEPT) != 0;
                 if (!disallowIntercept) {
 
-                    _**intercepted = onInterceptTouchEvent(ev);**_
+                    //（3）
+                    //ViewGrou的方法，见后面的源码，官方有4大段的英文注释。
+                    intercepted = onInterceptTouchEvent(ev);
 
                     ev.setAction(action); // restore action in case it was changed
                 } else {
@@ -101,7 +108,7 @@
             ...
 
          if (!canceled && !intercepted) {
-
+           ...
           }
 
            if (mFirstTouchTarget == null) {
