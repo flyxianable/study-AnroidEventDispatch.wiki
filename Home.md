@@ -26,7 +26,9 @@
 
 2、Activity dispatchTouchEvent源码：
 
+
    public boolean dispatchTouchEvent(MotionEvent ev) {
+
         if (ev.getAction() == MotionEvent.ACTION_DOWN) {
             onUserInteraction();
         }
@@ -43,6 +45,7 @@
 ![ViewGroup事件分发](https://github.com/flyxianable/EventDispatchDemo/blob/main/ViewGroup%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91.webp)
 
 2、ViewGroup onInterceptTouchEvent源码
+
     public boolean onInterceptTouchEvent(MotionEvent ev) {
         if (ev.isFromSource(InputDevice.SOURCE_MOUSE)
                 && ev.getAction() == MotionEvent.ACTION_DOWN
