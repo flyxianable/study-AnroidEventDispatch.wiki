@@ -42,7 +42,8 @@
 
 **1、图解**
 
-![ViewGroup事件分发](https://github.com/flyxianable/EventDispatchDemo/blob/main/ViewGroup%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91.webp)
+![ViewGroup事件分发](https://github.com/flyxianable/EventDispatchDemo/blob/dev/ViewGoup%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91_%E6%A0%87%E6%B3%A8.png)
+后面源码可以按照标注对应着看
 
 2、ViewGroup onInterceptTouchEvent源码
 
@@ -55,6 +56,7 @@
         }
         return false;
     }
+
 
 **2、ViewGroup dispatchTouchEvent源码 （1）**
 
