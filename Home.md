@@ -200,5 +200,13 @@ public boolean onInterceptTouchEvent(MotionEvent ev) {
         return false;
 
     }
-   
+
+    1. 所有的dispatchTouchEvent当为true的时候则直接消费（），为false的时候则传递给上一层的onTouchEvent方法，Activity例外false它也会消费掉，
+当为super方法的时候则向下一层的dispatchTouchEvent传递，注意：ViewGroup由于有onInterceptTouchEvent，他会先传递到onInterceptTouchEvent！！！
+
+    2.onInterceptTouchEvent（ViewGroup特有）为super/false时候可以向下一层传递到dispatchTouchEvent，当为true的时候，则表示要自己消化，则会传递到自身的onTouchEvent方法。
+
+    3.所有的onTouchEvent方法，当返回为true的时候表示自己要消费（结束），当为super/false的话则传递给上一层的onTouchEvent方法。
+
+
 
