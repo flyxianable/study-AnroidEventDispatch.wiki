@@ -2,6 +2,8 @@
 
 ## 参考一 ：https://www.jianshu.com/p/a1ff7f15c137
 
+           https://www.jianshu.com/p/38015afcdb58
+
 ### 1、Activity的窗体关系
 
 ![Activity的窗体关系](https://github.com/flyxianable/EventDispatchDemo/blob/main/event1.jpg)
