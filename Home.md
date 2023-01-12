@@ -15,7 +15,10 @@
 ### 3、事件分发过程
 
     1. 所有的dispatchTouchEvent当为true的时候则直接消费（），为false的时候则传递给上一层的onTouchEvent方法，Activity例外false它也会消费掉，
+
     当为super方法的时候则向下一层的dispatchTouchEvent传递，注意：ViewGroup由于有onInterceptTouchEvent，他会先传递到onInterceptTouchEvent！！！
+
+    （return super.dispatchTouchEvent(ev) 才是往下走，返回true 或者 false 事件就被消费了）
 
     2.onInterceptTouchEvent（ViewGroup特有）为super/false时候可以向下一层传递到dispatchTouchEvent，当为true的时候，则表示要自己消化，
     则会传递到自身的onTouchEvent方法。
@@ -24,7 +27,7 @@
 
 ![事件分发过程](https://github.com/flyxianable/EventDispatchDemo/blob/main/event3.jpg)
 
-![image](https://user-images.githubusercontent.com/2321886/211970842-46b5a4ca-fc16-4f36-b2ac-cf16be218bc2.png)
+![image](https://user-images.githubusercontent.com/2321886/211971192-f6dfeaa7-67c6-4355-a1e0-cb5729092e29.png)
 
 
 ## 参考二：
