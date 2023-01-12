@@ -24,6 +24,8 @@
 
 ![事件分发过程](https://github.com/flyxianable/EventDispatchDemo/blob/main/event3.jpg)
 
+![image](https://user-images.githubusercontent.com/2321886/211970842-46b5a4ca-fc16-4f36-b2ac-cf16be218bc2.png)
+
 
 ## 参考二：
 
@@ -33,8 +35,6 @@
 1、图解
 
 ![activity事件分发](https://github.com/flyxianable/EventDispatchDemo/blob/main/activity%E4%BA%8B%E4%BB%B6%E5%88%86%E5%8F%91.webp)
-
-![image](https://user-images.githubusercontent.com/2321886/211970842-46b5a4ca-fc16-4f36-b2ac-cf16be218bc2.png)
 
 
 2、Activity dispatchTouchEvent源码：
