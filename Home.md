@@ -16,7 +16,9 @@
 
     1. 所有的dispatchTouchEvent当为true的时候则直接消费（），为false的时候则传递给上一层的onTouchEvent方法，Activity例外false它也会消费掉，
 
-    当为super方法的时候则向下一层的dispatchTouchEvent传递，注意：ViewGroup由于有onInterceptTouchEvent，他会先传递到onInterceptTouchEvent！！！
+    当为super方法的时候则向下一层的dispatchTouchEvent传递，注意：ViewGroup由于有onInterceptTouchEvent，
+
+   他会先传递到onInterceptTouchEvent！！！
 
     （return super.dispatchTouchEvent(ev) 才是往下走，返回true 或者 false 事件就被消费了）
 
